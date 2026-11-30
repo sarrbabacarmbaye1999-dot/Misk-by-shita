@@ -1,0 +1,381 @@
+/* STYLE GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+}
+
+/* EN-TETE */
+header {
+    text-align: center;
+    padding: 20px 15px;
+    background-color: #000;
+}
+
+header h1 {
+    color: #d4af37;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #ddd;
+    margin-top: 10px;
+}
+
+/* LOGO */
+.logo {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 8px;
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+    background-color: #171717;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ACCUEIL */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(#000000cc, #000000cc);
+}
+
+.hero h2 {
+    color: #d4af37;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.bouton {
+    display: inline-block;
+    background-color: #d4af37;
+    color: #000;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SECTION PARFUMS */
+#parfums {
+    padding: 40px 12px;
+    text-align: center;
+}
+
+#parfums h2 {
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* GRILLE DES PRODUITS */
+.produits {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* CARTES DES PARFUMS */
+.carte-produit {
+    background-color: #1a1a1a;
+    border: 1px solid #b89635;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: center;
+    min-width: 0;
+    transition: transform 0.3s;
+}
+
+.carte-produit:hover {
+    transform: translateY(-5px);
+}
+
+.carte-produit img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.carte-produit h3 {
+    color: #d4af37;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.prix {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.commander {
+    display: block;
+    background-color: #d4af37;
+    color: black;
+    padding: 10px 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.commander:hover {
+    background-color: #f1d36b;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #171717;
+}
+
+#contact h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* PIED DE PAGE */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+    background-color: #000;
+}
+
+/* TELEPHONE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .logo {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+/* GRAND ECRAN */
+@media (min-width: 768px) {
+    .produits {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .carte-produit {
+        padding: 20px;
+    }
+
+    .carte-produit img {
+        height: 230px;
+    }
+
+    .carte-produit h3 {
+        font-size: 20px;
+    }
+
+    .prix {
+        font-size: 18px;
+    }
+}
+/* BARRE DE RECHERCHE */
+
+#recherche {
+    width: 90%;
+    max-width: 450px;
+    padding: 14px;
+    margin: 0 auto 30px;
+    display: block;
+    border: 1px solid #d4af37;
+    border-radius: 25px;
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#recherche::placeholder {
+    color: #aaa;
+}
+
+#recherche:focus {
+    border-color: #f1d36b;
+}
+/* Style des catégories */
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.categories button {
+    background-color: #111;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categories button:hover {
+    background-color: #d4af37;
+    color: #111;
+}
+/* Bouton du panier */
+#ouvrir-panier {
+    background-color: #d4af37;
+    color: #111;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px auto;
+    display: block;
+}
+
+#ouvrir-panier:hover {
+    background-color: #f0d675;
+}
+/* Bouton Ajouter au panier */
+.ajouter-panier {
+    background-color: #d4af37;
+    color: #111;
+    border: 1px solid #d4af37;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.ajouter-panier:hover {
+    background-color: #111;
+    color: #d4af37;
+}
+/* Bouton Commander sur WhatsApp dans le panier */
+#commander-panier {
+    background-color: #111;
+    color: #d4af37;
+    border: 1px solid #d4af37;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#commander-panier:hover {
+    background-color: #d4af37;
+    color: #111;
+}
+/* Design du panier */
+#panier {
+    background-color: #111;
+    color: #fff;
+    border: 1px solid #d4af37;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
+
+#panier h2 {
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.article-panier {
+    border-bottom: 1px solid #d4af37;
+    padding: 12px 0;
+    margin-bottom: 10px;
+}
+
+.article-panier p {
+    margin: 6px 0;
+}
+
+#total-panier {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 20px;
+}
+/* Contrôle des quantités */
+.quantite-controle {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.quantite-controle button {
+    background-color: #d4af37;
+    color: #111;
+    border: 1px solid #d4af37;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.quantite-controle button:hover {
+    background-color: #111;
+    color: #d4af37;
+}
+
+.quantite-controle span {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 18px;
+}
