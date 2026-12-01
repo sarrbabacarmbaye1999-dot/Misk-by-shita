@@ -402,7 +402,7 @@ header .logo {
     margin: 0 auto;
 }
 
-@media screen and (max-width: 600px) {
+@media screen and (max-width: 65x) {
     .logo {
         width: 65px;
     }
