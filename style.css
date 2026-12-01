@@ -381,7 +381,7 @@ footer {
 }
 header .logo {
     display: block;
-    width: 115px;
+    width: 65px;
     height: auto;
     max-width: 70vw;
     object-fit: contain;
@@ -391,12 +391,12 @@ header .logo {
 /* Logo légèrement plus compact sur téléphone */
 @media (max-width: 600px) {
     header .logo {
-        width: 95px;
+        width: 65px;
     }
 }
 /* Agrandir le logo sur téléphone */
 .logo {
-    width: 180px;
+    width: 65px;
     height: auto;
     display: block;
     margin: 0 auto;
@@ -404,6 +404,6 @@ header .logo {
 
 @media screen and (max-width: 600px) {
     .logo {
-        width: 230px;
+        width: 65px;
     }
 }
