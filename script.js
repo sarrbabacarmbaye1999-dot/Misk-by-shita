@@ -45,8 +45,8 @@ const produits = [
     { nom: "TT-KIRKE", prix: 5000, image: "image/TT-KIRKE.jpeg" },
     { nom: "YUSUF", prix: 5000, image: "image/YUSUF.jpeg" },
     { nom: "YVES LIBRE", prix: 5000, image: "image/YVES LIBRE.jpeg" },
-    { nom: "YVES LIBRE W-180", prix: 5000, image: "image/YVES LIBRE W-180.jpeg" },
-    { nom: "LOGO", image: "image/LOGO.jpeg" }
+    { nom: "YVES LIBRE W-180", prix: 5000, image: "image/YVES LIBRE W-180.jpeg" }
+
 
 ];
 
