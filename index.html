@@ -10,7 +10,7 @@
 <body>
 
     <header>
-        <img src="LOGO.jpeg" alt="Logo Misk by shita" class="LOGO">
+        <img src="LOGO.jpeg" alt="Logo Misk by Shita" class="logo">
         
         <p>Le parfum de votre élégance</p>
     </header>
@@ -28,41 +28,43 @@
     </section>
 
     <section id="parfums">
-    <h2>Nos parfums</h2>
+        <h2>Nos parfums</h2>
 
-<button id="ouvrir-panier">
-    🛒 Mon panier (<span id="nombre-panier">0</span>)
-</button>
-<div id="panier" style="display: none;">
-    <h2>Mon panier</h2>
+        <button id="ouvrir-panier">
+            🛒 Mon panier (<span id="nombre-panier">0</span>)
+        </button>
 
-    <div id="articles-panier"></div>
+        <div id="panier" style="display: none;">
+            <h2>Mon panier</h2>
 
-    <p>
-        Total : <span id="total-panier">0</span> FCFA
-    </p>
+            <div id="articles-panier"></div>
 
-    <button id="commander-panier">
-        Commander sur WhatsApp
-    </button>
-</div>
-    <input
+            <p>
+                Total : <span id="total-panier">0</span> FCFA
+            </p>
 
-        type="text"
-        id="recherche"
-        placeholder="Rechercher un parfum..."
-    >
-    <div class="categories">
-    <button onclick="filtrerCategorie('Tous')">Tous</button>
-    <button onclick="filtrerCategorie('Femme')">Femme</button>
-    <button onclick="filtrerCategorie('Homme')">Homme</button>
-    <button onclick="filtrerCategorie('Mixte')">Mixte</button>
-    <button onclick="filtrerCategorie('Huile')">Huiles</button>
-</div>
+            <button id="commander-panier">
+                Commander sur WhatsApp
+            </button>
+        </div>
 
-    <div class="produits" id="liste-produits">
-    </div>
-</section>
+        <input
+            type="text"
+            id="recherche"
+            placeholder="Rechercher un parfum..."
+        >
+
+        <div class="categories">
+            <button onclick="filtrerCategorie('Tous')">Tous</button>
+            <button onclick="filtrerCategorie('Femme')">Femme</button>
+            <button onclick="filtrerCategorie('Homme')">Homme</button>
+            <button onclick="filtrerCategorie('Mixte')">Mixte</button>
+            <button onclick="filtrerCategorie('Huile')">Huiles</button>
+        </div>
+
+        <div class="produits" id="liste-produits">
+        </div>
+    </section>
 
     <section id="contact">
         <h2>Contactez-nous</h2>
