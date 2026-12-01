@@ -389,7 +389,7 @@ header .logo {
 }
 
 /* Logo légèrement plus compact sur téléphone */
-@media (max-width: 600px) {
+@media (max-width: 65px) {
     header .logo {
         width: 65px;
     }
