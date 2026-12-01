@@ -1,21 +1,21 @@
 const produits = [
-    { nom: "VANILLA VOYAGE", prix: 25000, image: "image/VANILLA VOYAGE.jpeg" },
-    { nom: "VICTORIA'S SECRET", prix: 10000, image: "image/VICTORIA'S SECRET.jpeg" },
-    { nom: "VANILLA AURA", prix: 25000, image: "image/VANILLA AURA.jpeg" },
-    { nom: "CANNES NOVA", prix: 4000, image: "image/CANNES NOVA.jpeg" },
-    { nom: "COCO CHANEL", prix: 20000, image: "image/COCO CHANEL.jpeg" },
-    { nom: "HUILE PARFUMEE", prix: 1500, image: "image/HUILE PARFUMEE.jpeg" },
-    { nom: "INTENSELY", prix: 20000, image: "image/INTENSELY.jpeg" },
-    { nom: "KAY ALI", prix: 20000, image: "image/KAY ALI.jpeg" },
-    { nom: "KHAMRAH QAHWA", prix: 23000, image: "image/KHAMRAH QAHWA.jpeg" },
-    { nom: "LIBRE 10 ml", prix: 12000, image: "image/LIBRE.jpeg" },
-    { nom: "LIBRE 20 ml", prix: 22000, image: "image/LIBRE.jpeg" },
-    { nom: "MARSHMALLOW", prix: 10000, image: "image/MARSHMALLOW.jpeg" },
-    { nom: "MUSUF WARDI", prix: 10000, image: "image/MUSUF WARDI.jpeg" },
-    { nom: "MY WAY", prix: 20000, image: "image/MY WAY.jpeg" },
-    { nom: "OPHYLIA", prix: 22000, image: "image/OPHYLIA.jpeg" },
-    { nom: "SOL JANEIRO", prix: 2000, image: "image/SOL JANEIRO.jpeg" },
-    { nom: "MUSQUE", prix: 3000, image: "image/MUSQUE.jpeg" }
+    { nom: "VANILLA VOYAGE", prix: 25000, image: "VANILLA VOYAGE.jpeg" },
+    { nom: "VICTORIA'S SECRET", prix: 10000, image: "VICTORIA'S SECRET.jpeg" },
+    { nom: "VANILLA AURA", prix: 25000, image: "VANILLA AURA.jpeg" },
+    { nom: "CANNES NOVA", prix: 4000, image: "CANNES NOVA.jpeg" },
+    { nom: "COCO CHANEL", prix: 20000, image: "COCO CHANEL.jpeg" },
+    { nom: "HUILE PARFUMEE", prix: 1500, image: "HUILE PARFUMEE.jpeg" },
+    { nom: "INTENSELY", prix: 20000, image: "INTENSELY.jpeg" },
+    { nom: "KAY ALI", prix: 20000, image: "KAY ALI.jpeg" },
+    { nom: "KHAMRAH QAHWA", prix: 23000, image: "KHAMRAH QAHWA.jpeg" },
+    { nom: "LIBRE 10 ml", prix: 12000, image: "LIBRE.jpeg" },
+    { nom: "LIBRE 20 ml", prix: 22000, image: "LIBRE.jpeg" },
+    { nom: "MARSHMALLOW", prix: 10000, image: "MARSHMALLOW.jpeg" },
+    { nom: "MUSUF WARDI", prix: 10000, image: "MUSUF WARDI.jpeg" },
+    { nom: "MY WAY", prix: 20000, image: "MY WAY.jpeg" },
+    { nom: "OPHYLIA", prix: 22000, image: "OPHYLIA.jpeg" },
+    { nom: "SOL JANEIRO", prix: 2000, image: "SOL JANEIRO.jpeg" },
+    { nom: "MUSQUE", prix: 3000, image: "MUSQUE.jpeg" }
 ];
 
 const listeProduits = document.getElementById("liste-produits");
