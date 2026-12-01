@@ -394,3 +394,16 @@ header .logo {
         width: 95px;
     }
 }
+/* Agrandir le logo sur téléphone */
+.logo {
+    width: 180px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 600px) {
+    .logo {
+        width: 230px;
+    }
+}
