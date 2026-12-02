@@ -411,8 +411,8 @@ header .logo {
     object-fit: contain;
 }
 header img.LOGO {
-    width: 70px !important;
-    max-width: 70px !important;
+    width: 100px !important;
+    max-width: 100px !important;
     height: auto !important;
     display: block;
     margin: 0 auto;
